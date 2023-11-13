@@ -337,7 +337,9 @@ Dit is de stijl die wordt gebruikt voor de navigation bar van de website.
 }
 ```
 ## Componenten
+Spatwater maakt alleen gebruik van een accordion.
 
+![image](https://github.com/Mossati/look-and-feel-living-styleguide/assets/47789542/cfc78610-47cc-4b06-a216-61e67e065061)
 
 ## Body
 Dit is de basis code die wordt gebruikt om te beginnen met de stijl van Spatwater.
